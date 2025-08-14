@@ -1,0 +1,386 @@
+/* Google Font: Poppins */
+:root {
+  --primary: #5a4bff;
+  --primary-dark: #4839e0;
+  --grey-100: #f7f7f8;
+  --grey-700: #4b5563;
+  --grey-900: #111827;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+}
+
+img {
+  max-width: 75%;
+  display: block;
+  border-radius: 1rem;
+}
+
+header {
+  padding: 30px 0px;
+  background-color: #ffffff;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+}
+
+.logo {
+  color: #5B5BF1;
+  font-weight: bold;
+  font-size: 32px;
+  margin-left: 5%;
+}
+
+.try-btn.small {
+  padding: 12px 15px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  border: 1px solid #6969f3;
+  border-radius: 50px;
+  color: #5e51d4;
+  text-decoration: none;
+  font-size: 20px;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+header.hero {
+  display: flex;
+  background-color: #ffffff;
+ justify-content: space-between;
+  align-items: center;
+
+}
+
+.content{
+  padding: 0px 100px;
+  align-content: center;
+}
+
+h1.hero-content {
+  font-size: 35px;
+  color: #1e1e1e;
+  font-weight: bolder;
+}
+
+p.hero-content {
+  font-size: 16px;
+  color: #777;
+  max-width: 500px;
+  max-height: 100px;
+}
+
+.hero__image {
+  max-width: 50%;
+  border-radius: 10px;
+  margin-left: auto;
+}
+
+.cta-input {
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  padding: .8em 1.8em;
+  border-radius: 2rem;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: background .2s ease-in;
+}
+
+#cta-email{
+  padding: .8em 1.2em;
+  border: 1px solid var(--grey-700);
+  border-radius: 2rem;
+  font-size: 1rem;
+}
+
+.email-btn {
+  background-color: #4f46e5;
+  border-color: #4f46e5;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 999px;  
+  text-decoration: none;
+  font-weight: 500;
+}
+
+h2.card-services {
+  text-align: center;
+  padding-top: 80px;
+  font-weight: bolder;
+}
+
+.card p {
+  font-size: 14px;
+  color: #000000;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 50px 0px;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+
+.card {
+  width: 280px;
+  padding: 30px 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+ /* change here */
+
+.card.card-blue:hover,
+.card.card-lightblue:hover,
+.card.card-yellow:hover {
+  background-color: blue;
+  color: white;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+.card:hover h3,
+.card:hover p {
+  color: white;
+}
+
+/* Color themes */
+.card.card-blue {
+  background-color: rgb(47, 233, 47);
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.card.card-lightblue {
+  background-color: #6ec3eb;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.card.card-yellow {
+  background-color: #f0de7c;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.task-section {
+  padding: 80px 0px;
+  display: flex;
+  justify-content: center;
+  background-color: #ffffff;
+}
+
+.task-image {
+  max-width: 40%;
+  border-radius: 10px;
+}
+
+.task-content h2 {
+  font-size: 30px;
+  color: #1e1e1e;
+  font-weight: bolder;
+}
+
+.task-content p {
+  font-size: 16px;
+  color: #777;
+  line-height: 1.6;
+  max-width: 500px;
+  max-height: 100px;
+}
+
+.learn-btn {
+  background-color: #4f46e5;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 999px;  
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.learn-btn:hover {
+  background-color: #3730a3;
+}
+
+.btn {
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  padding: .8em 1.8em;
+  border-radius: 2rem;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: background .2s ease-in;
+}
+
+.task {
+  padding: 80px 0px;
+  display: flex;
+  background-color: #ffffff;
+  margin: auto;
+  padding: 80px;
+  justify-content: center;
+  
+}
+
+.text-content h2 {
+  font-size: 30px;
+  color: #1e1e1e;
+  font-weight: bolder;
+}
+
+.text-content p {
+  font-size: 16px;
+  color: #777;
+  line-height: 1.6;
+  max-width: 500px;
+  max-height: 100px;
+}
+
+.text-image {
+  max-width: 60%;
+  border-radius: 10px;
+  margin-left: 10%;
+  margin-right: 10%;
+  display: flex;
+}
+
+.top-image img {
+  max-width: 400px;
+  height: auto;
+}
+
+.trust-section {
+  text-align: center;
+  font-weight: bolder;
+  font-size: 15px;
+}
+
+.user-img {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 5px ;
+  max-width: 100%;
+  height: 100%;
+  width: 100%;
+  margin-left: 100px;
+}
+.user1{
+  max-width: 20%;
+  border-radius: 10px;
+  padding: 0px 50px;
+}
+
+.user2{
+  padding: 0px 50px;
+  display: flex;
+  justify-content: flex-end;
+  height: auto;
+  max-width: 20%;
+  margin-left: auto;
+}
+
+.topic2 {
+  text-align: center;
+  color: #5B5BF1;
+  font-weight: bolder;
+  font-size: 70px;
+  padding: 0px 0px;
+}
+
+.container {
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+h1 {
+ font-size: 24px;
+ font-weight: bold;
+ color: #1a1a1a;
+ margin-bottom: 10px;
+}
+
+p {
+ font-size: 10px;
+ color: #000000;
+ margin-bottom: 20px;
+ line-height: 1.4;
+}
+
+.form {
+ display: flex;
+ justify-content: center;
+ gap: 10px;
+}
+
+.input {
+ padding: 10px 15px;
+ border-radius: 20px;
+ border: 1px solid #ddd;
+ font-size: 14px;
+ width: 220px;
+ outline: none;
+}
+
+#cta-email2{
+  padding: .8em 1.2em;
+  border: 1px solid var(--grey-700);
+  border-radius: 2rem;
+  font-size: 1rem;  
+}
+
+.try-btn { 
+  background-color: #4f46e5;
+  border: 1px solid #4f46e5;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 999px;  
+  text-decoration: none;
+  font-size: 20px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+ }
+
+button:hover {
+ background-color: #4a56e0;
+}
+
+body.zoomed-out {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+body.zoomed-out .logo {
+  margin-right: 400px;
+}
+body.zoomed-out .user2 {
+  margin-left: auto;
+  margin-right: auto;
+  justify-content: center;
+}
+body.zoomed-out .try-btn {
+  width: 150px;
+  text-align: center;        
+  display: inline-flex;     
+  justify-content: center;  
+  align-items: center;       
+}
